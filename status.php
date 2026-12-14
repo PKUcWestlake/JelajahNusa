@@ -1,0 +1,3 @@
+<?php $pageTitle='Status Sistem';require 'includes/data.php';require 'includes/header.php'; ?>
+<section class="subhero"><div class="container"><small class="eyebrow">SYSTEM CHECK</small><h1>Status JelajahNusa.</h1><p>Informasi runtime sederhana untuk pengujian deployment.</p></div></section><section class="section container narrow"><div class="panel"><h2>● Semua siap diakses</h2><?php foreach([["PHP Runtime",PHP_VERSION],["Waktu Server",date("d M Y H:i:s")],["Database","Tidak digunakan"],["Aplikasi","JelajahNusa Demo"]] as $r):?><div class="status-row"><span><?=$r[0]?></span><b><?=$r[1]?></b></div><?php endforeach;?></div><p class="muted">Bukan monitoring infrastruktur produksi.</p></section>
+<?php require 'includes/footer.php'; ?>

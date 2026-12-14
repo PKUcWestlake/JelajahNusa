@@ -1,0 +1,3 @@
+<?php $pageTitle='Cerita';require 'includes/data.php';require 'includes/header.php'; ?>
+<section class="subhero"><div class="container"><small class="eyebrow">FIELD NOTES & LOCAL STORIES</small><h1>Jurnal dari<br><i>jalanan.</i></h1><p>Catatan kecil, panduan praktis, dan inspirasi perjalanan.</p></div></section><section class="section container"><div class="stories"><?php foreach($stories as $i=>$s):?><article><small><?=$s[0]?></small><h3><?=$s[1]?></h3><p><?=$s[2]?></p><a class="simple" href="cerita-detail.php?id=<?=$i?>">Baca selengkapnya ↗</a></article><?php endforeach;?></div></section>
+<?php require 'includes/footer.php'; ?>
